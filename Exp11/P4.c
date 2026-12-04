@@ -1,4 +1,7 @@
-#include <stdio.h>
+
+//it 108
+// ompatel
+#include<stdio.h>
 
 int* maximum(int a[], int n)
 {

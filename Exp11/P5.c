@@ -1,3 +1,5 @@
+//ompatel
+//it108
 #include <stdio.h>
 
 int main()

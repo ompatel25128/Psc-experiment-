@@ -1,7 +1,8 @@
 #include <stdio.h>
 
 int main() {
-    // Demonstration of \n (Newline) and \t (Tab)
+    // om patel
+    //it108
     printf("Using Newline (\\n):\n");
     printf("Hello\nWorld\n\n");
     

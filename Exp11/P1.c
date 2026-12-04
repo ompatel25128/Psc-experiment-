@@ -1,4 +1,6 @@
 #include <stdio.h>
+//it 108
+//ompatel
 
 void swap(int *a, int *b)
 {

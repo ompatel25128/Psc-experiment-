@@ -1,6 +1,6 @@
+// Name: Om Patel
+// Roll Number: IT 108
 #include <stdio.h>
-//it 108
-//ompatel
 
 void swap(int *a, int *b)
 {

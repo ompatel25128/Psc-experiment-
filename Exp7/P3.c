@@ -1,4 +1,8 @@
-
+/*
+Name        : Om Patel
+Roll Number : IT 108
+Div         : F2
+*/
 #include <stdio.h>
 
 float amount(float p, float r, int n)

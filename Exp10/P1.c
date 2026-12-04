@@ -1,6 +1,6 @@
-#include <stdio.h>
-//om patel
-//it108
+// Name: Om Patel
+// Roll Number: IT 108
+#include<stdio.h>
 
 union book
 {

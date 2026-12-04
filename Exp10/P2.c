@@ -1,7 +1,7 @@
+// Name: Om Patel
+// Roll Number: IT 108
 #include <stdio.h>
 #include <string.h>
-//om patel
-//it108
 
 union details
 {

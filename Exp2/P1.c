@@ -1,5 +1,8 @@
-// Display student details
-// Name: Om Patel
+/*
+Name        : Om Patel
+Roll Number : IT 108
+Div         : F2
+*/
 #include <stdio.h>
 
 int main() {

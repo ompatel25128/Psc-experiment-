@@ -1,3 +1,8 @@
+/*
+Name        : Om Patel
+Roll Number : IT 108
+Div         : F2
+*/
 #include <stdio.h>
 
 void sort(int a[], int n)

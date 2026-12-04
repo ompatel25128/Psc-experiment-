@@ -1,3 +1,5 @@
+// Display student details
+// Name: Om Patel
 #include <stdio.h>
 
 int main() {

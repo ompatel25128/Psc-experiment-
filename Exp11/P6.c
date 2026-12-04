@@ -1,3 +1,5 @@
+//ompatel
+//it 108
 #include <stdio.h>
 
 struct student

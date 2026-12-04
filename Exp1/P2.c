@@ -1,8 +1,8 @@
-#include <stdio.h>
+// Name: Om Patel
+// Roll Number: IT 108
+#include<stdio.h>
 
 int main() {
-    // om patel
-    //it108
     printf("Using Newline (\\n):\n");
     printf("Hello\nWorld\n\n");
     

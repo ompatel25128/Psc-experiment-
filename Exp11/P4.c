@@ -1,6 +1,5 @@
-
-//it 108
-// ompatel
+// Name: Om Patel
+// Roll Number: IT 108
 #include<stdio.h>
 
 int* maximum(int a[], int n)
